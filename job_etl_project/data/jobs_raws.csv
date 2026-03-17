@@ -1,0 +1,9 @@
+job_id,title,company,location,salary,posted_date,job_type,source
+1,Data Engineer,Amazon,Seattle WA,120000,2026-03-10,Full-time,manual
+2,Data Analyst,Google,Chicago IL,95000,2026-03-09,Full-time,manual
+3,Junior Data Engineer,Capital One,McLean VA,105000,2026-03-08,Full-time,manual
+4,Analytics Engineer,Airbnb,Remote,115000,2026-03-11,Full-time,manual
+5,Data Engineer Intern,Stripe,San Francisco CA,45/hour,2026-03-12,Internship,manual
+6,BI Developer,Cisco,Austin TX,98000,2026-03-07,Full-time,manual
+7,ETL Developer,Salesforce,Indianapolis IN,102000,2026-03-06,Full-time,manual
+8,Data Engineer,Netflix,Los Gatos CA,140000,2026-03-13,Full-time,manual
